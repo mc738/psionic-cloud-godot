@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://btmontkfuxxyl"]
+
+[ext_resource type="Script" uid="uid://bv5p0ibgwurcf" path="res://addons/world_generator/scripts/Components/WorldGeneratorGraphView.cs" id="1_te7lj"]
+[ext_resource type="Script" uid="uid://chbhexg6ekov0" path="res://addons/world_generator/scripts/WorldGenerator.cs" id="1_uwsrl"]
+[ext_resource type="Script" uid="uid://cvc1qd5b105lv" path="res://addons/world_generator/GraphSidePanel.cs" id="3_x5h41"]
+[ext_resource type="Script" uid="uid://tahmka2ey6g3" path="res://addons/world_generator/scripts/Components/PreviewViewPort.cs" id="4_um6xb"]
+
+[node name="WorldGenerator" type="Control" unique_id=2034026833]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uwsrl")
+
+[node name="TabBar" type="TabBar" parent="." unique_id=766022135]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=1139410813]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 0
+
+[node name="GraphView" type="HBoxContainer" parent="TabContainer" unique_id=246380018]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="Graph" type="GraphEdit" parent="TabContainer/GraphView" unique_id=1295830726]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("1_te7lj")
+metadata/_custom_type_script = "uid://bv5p0ibgwurcf"
+
+[node name="SidePanel" type="VBoxContainer" parent="TabContainer/GraphView" unique_id=39239551]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_stretch_ratio = 2.48
+script = ExtResource("3_x5h41")
+
+[node name="Label" type="Label" parent="TabContainer/GraphView/SidePanel" unique_id=2117948295]
+layout_mode = 2
+text = "Test
+"
+
+[node name="Preview" type="VBoxContainer" parent="TabContainer" unique_id=788728107]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="PreviewViewport" type="SubViewportContainer" parent="TabContainer/Preview" unique_id=1333321800 node_paths=PackedStringArray("shortcut_context")]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 0
+shortcut_context = NodePath("..")
+script = ExtResource("4_um6xb")
+
+[node name="SubViewport" type="SubViewport" parent="TabContainer/Preview/PreviewViewport" unique_id=196064360]
+handle_input_locally = false
+size = Vector2i(800, 600)
+render_target_update_mode = 0
+
+[node name="Preview" type="Node3D" parent="TabContainer/Preview/PreviewViewport/SubViewport" unique_id=2107716219]
+
+[node name="PreviewCamera" type="Camera3D" parent="TabContainer/Preview/PreviewViewport/SubViewport/Preview" unique_id=575426572]
+
+[connection signal="ShowContextMenu" from="TabContainer/GraphView/Graph" to="." method="ShowContextMenu"]
+[connection signal="node_deselected" from="TabContainer/GraphView/Graph" to="." method="GraphNodeDeselected"]
+[connection signal="node_selected" from="TabContainer/GraphView/Graph" to="." method="GraphNodeSelected"]

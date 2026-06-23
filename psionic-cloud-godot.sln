@@ -1,0 +1,49 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "psionic-cloud-godot", "psionic-cloud-godot.csproj", "{17D7AE91-121A-400D-9B17-0AC4F1A0998E}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PsionicCloud.Godot.GraphTools", "PsionicCloud.Godot.GraphTools\PsionicCloud.Godot.GraphTools.fsproj", "{232111D7-7D5D-4919-8786-07CDD6D59CAE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "_external", "_external", "{38139E76-F823-4969-8CFB-39272907D6D4}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PsiStore", "..\..\dotnet\PsiTools\PsiStore\PsiStore.fsproj", "{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PsiTools.FastNoiseLite", "..\..\dotnet\PsiTools\PsiTools.FastNoiseLite\PsiTools.FastNoiseLite.csproj", "{3F81BB1B-0687-4F50-8A05-B89501902E4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{17D7AE91-121A-400D-9B17-0AC4F1A0998E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17D7AE91-121A-400D-9B17-0AC4F1A0998E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17D7AE91-121A-400D-9B17-0AC4F1A0998E}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{17D7AE91-121A-400D-9B17-0AC4F1A0998E}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{17D7AE91-121A-400D-9B17-0AC4F1A0998E}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{17D7AE91-121A-400D-9B17-0AC4F1A0998E}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+		{232111D7-7D5D-4919-8786-07CDD6D59CAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{232111D7-7D5D-4919-8786-07CDD6D59CAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{232111D7-7D5D-4919-8786-07CDD6D59CAE}.ExportDebug|Any CPU.ActiveCfg = Debug|Any CPU
+		{232111D7-7D5D-4919-8786-07CDD6D59CAE}.ExportDebug|Any CPU.Build.0 = Debug|Any CPU
+		{232111D7-7D5D-4919-8786-07CDD6D59CAE}.ExportRelease|Any CPU.ActiveCfg = Debug|Any CPU
+		{232111D7-7D5D-4919-8786-07CDD6D59CAE}.ExportRelease|Any CPU.Build.0 = Debug|Any CPU
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}.ExportDebug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}.ExportDebug|Any CPU.Build.0 = Debug|Any CPU
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}.ExportRelease|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0}.ExportRelease|Any CPU.Build.0 = Debug|Any CPU
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F}.ExportDebug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F}.ExportDebug|Any CPU.Build.0 = Debug|Any CPU
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F}.ExportRelease|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F}.ExportRelease|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FE7C3F93-7CAC-414E-BE7F-0DD8091565D0} = {38139E76-F823-4969-8CFB-39272907D6D4}
+		{3F81BB1B-0687-4F50-8A05-B89501902E4F} = {38139E76-F823-4969-8CFB-39272907D6D4}
+	EndGlobalSection
+EndGlobal

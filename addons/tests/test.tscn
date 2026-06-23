@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cib7whweylw1l"]
+
+[ext_resource type="Script" uid="uid://c848xp1lcxcdu" path="res://addons/tests/scripts/TestGraphView.cs" id="1_4sr34"]
+[ext_resource type="Script" uid="uid://bowlxot2q4rcx" path="res://addons/tests/Test.cs" id="1_rmiac"]
+
+[node name="Test" type="Control" unique_id=1318589731]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rmiac")
+
+[node name="TestGraphView" type="GraphEdit" parent="." unique_id=1185997501]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4sr34")
+metadata/_custom_type_script = "uid://c848xp1lcxcdu"
+
+[connection signal="ShowContextMenu" from="TestGraphView" to="." method="ShowContextMenu"]
+[connection signal="connection_request" from="TestGraphView" to="TestGraphView" method="OnConnectionRequest"]
